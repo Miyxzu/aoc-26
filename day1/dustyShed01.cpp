@@ -1,5 +1,5 @@
 #define LOADER_NO_MAIN
-#include "../loader.cpp"
+#include "../loader/loader.cpp"
 #include <iostream>
 #include <sstream>
 #include <unordered_map>
@@ -60,7 +60,6 @@ array<int, 3> bottom3IDs(const unordered_map<int, int> &ids)
 
 int main(int argc, char const *argv[])
 {
-    // Write comment later
     string input;
     if (argc > 1 && string(argv[1]) == "-")
         input.assign(istreambuf_iterator<char>(cin), {});
